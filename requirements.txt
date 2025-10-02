@@ -1,0 +1,5 @@
+pybit==5.12.0
+python-dotenv==1.0.0
+pandas==2.2.2
+ta==0.10.3
+numpy==1.26.4
